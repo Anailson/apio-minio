@@ -156,4 +156,4 @@ https://github.com/Anailson/apio-minio
 
 ## Licença
 
-Uso educacional — curso AlgaWorks.
+
